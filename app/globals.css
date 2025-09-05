@@ -1,19 +1,147 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #1e1e1e;
+  --foreground: #f4f4f4;
 }
 
-@media (prefers-color-scheme: dark) {
+@media (prefers-color-scheme: light) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --background: #d4d4d4;
+    --foreground: #171717;
   }
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: 'Arial', sans-serif;
+}
+
+.calculator-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.calculator {
+  background-color: var(--background);
+  border-radius: 1.5rem; /* Smoother corners */
+  padding: 1.5rem;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
+  max-width: 320px;
+}
+
+.calculator-display {
+  background: #333;
+  color: #fff;
+  text-align: right;
+  padding: 1.25rem;
+  border-radius: 0.75rem;
+  font-size: 2.75rem;
+  margin-bottom: 1rem;
+  overflow: hidden;
+  box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.5); /* Recessed effect */
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.7);
+}
+
+.calculator-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.75rem;
+}
+
+.calculator-button {
+  padding: 1rem;
+  border-radius: 0.75rem;
+  font-size: 1.5rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  border: none;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+.calculator-button:active {
+  transform: translateY(2px);
+  box-shadow: 0 2px 3px rgba(0, 0, 0, 0.2);
+}
+
+/* Specific button styles - Dark Theme */
+.dark .digit-button {
+  background: linear-gradient(145deg, #2b2b2b, #212121);
+  color: var(--foreground);
+}
+
+.dark .digit-button:hover {
+  background: linear-gradient(145deg, #383838, #2b2b2b);
+}
+
+.dark .operator-button {
+  background: linear-gradient(145deg, #8a4dff, #6f2dc9);
+  color: #fff;
+}
+
+.dark .operator-button:hover {
+  background: linear-gradient(145deg, #9963ff, #7a3ddc);
+}
+
+.dark .clear-button {
+  background: linear-gradient(145deg, #ff6b6b, #e55c5c);
+  color: #fff;
+}
+
+.dark .clear-button:hover {
+  background: linear-gradient(145deg, #ff7a7a, #e56b6b);
+}
+
+.dark .equals-button {
+  background: linear-gradient(145deg, #3c82f6, #2563eb);
+  color: #fff;
+}
+
+.dark .equals-button:hover {
+  background: linear-gradient(145deg, #4c8cf7, #3574ed);
+}
+
+/* Specific button styles - Light Theme */
+.light .calculator-button {
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.light .digit-button {
+  background: linear-gradient(145deg, #e0e0e0, #ffffff);
+  color: #1f2937;
+}
+
+.light .digit-button:hover {
+  background: linear-gradient(145deg, #d4d4d4, #f0f0f0);
+}
+
+.light .operator-button {
+  background: linear-gradient(145deg, #c084fc, #a855f7);
+  color: #fff;
+}
+
+.light .operator-button:hover {
+  background: linear-gradient(145deg, #d6b3fc, #c084fc);
+}
+
+.light .clear-button {
+  background: linear-gradient(145deg, #ef4444, #dc2626);
+  color: #fff;
+}
+
+.light .clear-button:hover {
+  background: linear-gradient(145deg, #f87171, #ef4444);
+}
+
+.light .equals-button {
+  background: linear-gradient(145deg, #60a5fa, #3b82f6);
+  color: #fff;
+}
+
+.light .equals-button:hover {
+  background: linear-gradient(145deg, #70b0fc, #4c8cf7);
 }

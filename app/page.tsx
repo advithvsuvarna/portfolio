@@ -71,110 +71,110 @@ export default function Home() {
 
   return (
     <div className="flex justify-center items-center min-h-screen font-sans bg-background">
-      <div className="calculator p-4 rounded-xl shadow-lg border border-foreground/[.15] dark:border-white/[.15]">
-        <div className="calculator-display bg-foreground text-background text-right p-4 rounded-lg text-4xl mb-4 overflow-hidden">
+      <div className="calculator p-4 rounded-xl shadow-lg border border-foreground/[.15] dark:border-white/[.15] dark">
+        <div className="calculator-display">
           {displayValue}
         </div>
-        <div className="calculator-grid grid grid-cols-4 gap-2">
+        <div className="calculator-grid">
           <button
             onClick={handleClearClick}
-            className="col-span-3 bg-gray-300 text-black rounded-lg p-4 text-2xl font-bold dark:bg-gray-700 dark:text-white"
+            className="calculator-button clear-button col-span-3"
           >
             AC
           </button>
           <button
             onClick={() => handleOperatorClick("/")}
-            className="bg-orange-500 text-white rounded-lg p-4 text-2xl font-bold dark:bg-orange-600"
+            className="calculator-button operator-button"
           >
             &divide;
           </button>
           <button
             onClick={() => handleDigitClick("7")}
-            className="bg-gray-200 text-black rounded-lg p-4 text-2xl font-bold dark:bg-gray-800 dark:text-white"
+            className="calculator-button digit-button"
           >
             7
           </button>
           <button
             onClick={() => handleDigitClick("8")}
-            className="bg-gray-200 text-black rounded-lg p-4 text-2xl font-bold dark:bg-gray-800 dark:text-white"
+            className="calculator-button digit-button"
           >
             8
           </button>
           <button
             onClick={() => handleDigitClick("9")}
-            className="bg-gray-200 text-black rounded-lg p-4 text-2xl font-bold dark:bg-gray-800 dark:text-white"
+            className="calculator-button digit-button"
           >
             9
           </button>
           <button
             onClick={() => handleOperatorClick("*")}
-            className="bg-orange-500 text-white rounded-lg p-4 text-2xl font-bold dark:bg-orange-600"
+            className="calculator-button operator-button"
           >
             &times;
           </button>
           <button
             onClick={() => handleDigitClick("4")}
-            className="bg-gray-200 text-black rounded-lg p-4 text-2xl font-bold dark:bg-gray-800 dark:text-white"
+            className="calculator-button digit-button"
           >
             4
           </button>
           <button
             onClick={() => handleDigitClick("5")}
-            className="bg-gray-200 text-black rounded-lg p-4 text-2xl font-bold dark:bg-gray-800 dark:text-white"
+            className="calculator-button digit-button"
           >
             5
           </button>
           <button
             onClick={() => handleDigitClick("6")}
-            className="bg-gray-200 text-black rounded-lg p-4 text-2xl font-bold dark:bg-gray-800 dark:text-white"
+            className="calculator-button digit-button"
           >
             6
           </button>
           <button
             onClick={() => handleOperatorClick("-")}
-            className="bg-orange-500 text-white rounded-lg p-4 text-2xl font-bold dark:bg-orange-600"
+            className="calculator-button operator-button"
           >
             -
           </button>
           <button
             onClick={() => handleDigitClick("1")}
-            className="bg-gray-200 text-black rounded-lg p-4 text-2xl font-bold dark:bg-gray-800 dark:text-white"
+            className="calculator-button digit-button"
           >
             1
           </button>
           <button
             onClick={() => handleDigitClick("2")}
-            className="bg-gray-200 text-black rounded-lg p-4 text-2xl font-bold dark:bg-gray-800 dark:text-white"
+            className="calculator-button digit-button"
           >
             2
           </button>
           <button
             onClick={() => handleDigitClick("3")}
-            className="bg-gray-200 text-black rounded-lg p-4 text-2xl font-bold dark:bg-gray-800 dark:text-white"
+            className="calculator-button digit-button"
           >
             3
           </button>
           <button
             onClick={() => handleOperatorClick("+")}
-            className="bg-orange-500 text-white rounded-lg p-4 text-2xl font-bold dark:bg-orange-600"
+            className="calculator-button operator-button"
           >
             +
           </button>
           <button
             onClick={() => handleDigitClick("0")}
-            className="col-span-2 bg-gray-200 text-black rounded-lg p-4 text-2xl font-bold dark:bg-gray-800 dark:text-white"
+            className="calculator-button digit-button col-span-2"
           >
             0
           </button>
           <button
             onClick={handleDecimalClick}
-            className="bg-gray-200 text-black rounded-lg p-4 text-2xl font-bold dark:bg-gray-800 dark:text-white"
+            className="calculator-button digit-button"
           >
             .
           </button>
           <button
             onClick={handleEqualsClick}
-            className="bg-orange-500 text-white rounded-lg p-4 text-2xl font-bold dark:bg-orange-600"
+            className="calculator-button equals-button"
           >
             =
           </button>
